@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Happy Birthday Shumail</title>
+<meta name="claude:search" content="An animated birthday card for Shumail. Open the envelope, blow out the candles on a three-tier cake and answer a playful question.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Nastaliq+Urdu&display=swap">
+<style>
+  body{margin:0;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;
+    background:linear-gradient(160deg,#2b0a57,#7b1fa2 45%,#ff4f81 80%,#ffb347);
+    font-family:Georgia,serif;color:#fff;text-align:center;padding:20px;box-sizing:border-box}
+  h1{margin:0 0 4px;font-size:clamp(1.6rem,7vw,2.8rem);text-shadow:0 3px 12px rgba(0,0,0,.35)}
+  h2{margin:0 0 16px;font-size:clamp(2rem,10vw,3.6rem);color:#ffe066;text-shadow:0 3px 12px rgba(0,0,0,.35)}
+  svg{width:100%;max-width:520px;height:auto}
+  button{margin:20px 0 0;padding:14px 28px;border:0;border-radius:50px;background:#ffe066;color:#2b0a57;font:bold 1.1rem Georgia,serif;cursor:pointer;animation:pulse 1.4s infinite}
+  @keyframes pulse{50%{transform:scale(1.08)}}
+  #poem{margin:18px 0 0;padding:20px;max-width:420px;border-radius:18px;background:rgba(0,0,0,.35);line-height:2;font-size:1.1rem}
+  #poem[hidden]{display:none}
+  .fire ellipse{transform-box:fill-box;transform-origin:50% 100%;animation:flicker .45s ease-in-out infinite alternate;filter:drop-shadow(0 0 8px #ff9d00)}
+  .fire ellipse:nth-child(2){animation-delay:-.2s}
+  .fire ellipse:nth-child(3){animation-delay:-.33s}
+  @keyframes flicker{from{transform:rotate(-9deg) scale(1,.9)}to{transform:rotate(9deg) scale(.85,1.15)}}
+  body{position:relative;z-index:0;overflow-x:hidden}
+  #sky{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:-1}
+  #sky span{position:absolute;bottom:-60px;animation:rise linear infinite}
+  @keyframes rise{to{transform:translateY(-115vh) rotate(360deg)}}
+  .hb{animation:sway 2s ease-in-out infinite alternate}
+  @keyframes sway{to{transform:translateY(-10px)}}
+  #poem{font-family:'Noto Nastaliq Urdu','Jameel Noori Nastaleeq',serif;font-size:1.25rem;line-height:2.6}
+  svg{cursor:pointer}
+  .fire.off{display:none}
+  #wish{min-height:1.6em;margin:8px 0 0;font-size:1.4rem;color:#ffe066}
+  .conf{position:fixed;width:9px;height:14px;top:45%;left:50%;pointer-events:none;z-index:5}
+  #env{position:fixed;inset:0;z-index:10;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;background:linear-gradient(160deg,#2b0a57,#7b1fa2);transition:opacity .6s .9s;cursor:pointer;border:0;width:100%;color:#fff;font:1.2rem Georgia,serif;animation:none;margin:0;padding:0;border-radius:0}
+  #env.open{opacity:0;pointer-events:none}
+  .letter{position:relative;width:260px;height:170px;background:#ff8fb1;border-radius:10px}
+  .flap{position:absolute;inset:0 0 auto;height:95px;background:#ff4f81;clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .8s}
+  .seal{position:absolute;top:62px;left:105px;font-size:44px;transition:opacity .3s}
+  #env.open .flap{transform:rotateX(180deg)}
+  #env.open .seal{opacity:0}
+  #env #tap{animation:pulse 1.4s infinite}
+  #music{display:none;position:fixed;top:12px;right:12px;z-index:4;margin:0;padding:10px 16px;font-size:.95rem;animation:none}
+  #quiz{margin:36px 0 80px}
+  #quiz p{font-size:1.3rem}
+  #quiz button{animation:none;margin:8px}
+  #no{position:relative;transition:transform .18s}
+  #no.run{position:fixed;z-index:6;margin:0;transition:left .18s,top .18s}
+</style>
+</head>
+<body>
+  <button id="env" onclick="this.classList.add('open')">
+    <span class="letter"><span class="flap"></span><span class="seal">💖</span></span>
+    <span id="tap">Kholne ke liye tap karo</span>
+  </button>
+  <h1>My Dear Pretty Ex</h1>
+  <h2>Happy Birthday</h2>
+  <svg viewBox="-60 0 520 460" role="img" aria-label="Birthday cake with the name Shumail"><defs><linearGradient id="w"><stop offset="0" stop-color="#cfc3b4"/><stop offset="0.35" stop-color="#fffdf8"/><stop offset="0.65" stop-color="#f8f2e8"/><stop offset="1" stop-color="#bfb19f"/></linearGradient><linearGradient id="g"><stop offset="0" stop-color="#8a6418"/><stop offset="0.35" stop-color="#ffe9a0"/><stop offset="0.65" stop-color="#d4a737"/><stop offset="1" stop-color="#7a5510"/></linearGradient></defs><ellipse cx="200" cy="432" rx="95" ry="14" fill="url(#g)"/><path d="M130 392h140l-30 38h-80z" fill="url(#g)"/><ellipse cx="200" cy="388" rx="165" ry="30" fill="url(#g)"/><ellipse cx="200" cy="380" rx="165" ry="28" fill="#f3d57a"/><path d="M70 265V377A130 26.0 0 0 0 330 377V265Z" fill="url(#w)"/><ellipse cx="200" cy="265" rx="130" ry="26.0" fill="#fffaf0"/><path d="M78 270v17" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M94 276v13" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M112 280v25" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M126 282v12" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M139 284v10" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M157 286v27" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M173 286v34" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M185 287v17" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M205 287v27" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M222 287v18" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M236 286v13" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M252 285v16" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M264 284v30" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M280 281v18" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M295 279v15" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M311 275v19" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M240 343l6 3l-2 6l-6 -2z" fill="url(#g)"/><path d="M277 314l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M240 366l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M280 321l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M283 362l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M277 330l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M270 313l4 3l-2 4l-4 -1z" fill="url(#g)"/><path d="M304 306l3 2l-1 3l-3 -1z" fill="url(#g)"/><path d="M287 321l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M274 323l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M250 331l4 2l-2 4l-4 -1z" fill="url(#g)"/><path d="M288 321l4 3l-2 4l-4 -1z" fill="url(#g)"/><path d="M298 324l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M312 310l3 2l-1 3l-3 -1z" fill="url(#g)"/><path d="M253 355l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M253 326l4 2l-1 4l-4 -1z" fill="url(#g)"/><path d="M273 303l6 3l-2 6l-6 -2z" fill="url(#g)"/><path d="M311 368l6 4l-2 6l-6 -2z" fill="url(#g)"/><path d="M316 303l4 2l-2 4l-4 -1z" fill="url(#g)"/><path d="M317 356l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M315 344l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M104 180V265A96 19.200000000000003 0 0 0 296 265V180Z" fill="url(#w)"/><ellipse cx="200" cy="180" rx="96" ry="19.200000000000003" fill="#fffaf0"/><path d="M112 184v19" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M127 188v24" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M143 191v14" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M159 193v22" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M173 194v20" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M185 195v21" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M197 195v24" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M211 195v21" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M228 194v19" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M241 193v24" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M256 192v23" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M271 189v13" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M283 186v11" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M270 238l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M262 237l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M244 210l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M242 259l6 3l-2 6l-6 -2z" fill="url(#g)"/><path d="M236 220l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M255 221l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M264 232l4 2l-2 4l-4 -1z" fill="url(#g)"/><path d="M236 212l4 2l-2 4l-4 -1z" fill="url(#g)"/><path d="M257 249l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M240 224l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M244 215l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M284 241l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M268 212l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M251 256l5 3l-2 5l-5 -2z" fill="url(#g)"/><path d="M283 218l4 3l-2 4l-4 -1z" fill="url(#g)"/><path d="M253 256l4 3l-2 4l-4 -1z" fill="url(#g)"/><path d="M134 108V180A66 13.200000000000001 0 0 0 266 180V108Z" fill="url(#w)"/><ellipse cx="200" cy="108" rx="66" ry="13.200000000000001" fill="#fffaf0"/><path d="M142 110v23" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M162 115v16" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M178 116v20" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M196 117v25" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M209 117v18" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M224 116v11" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M242 114v29" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M256 111v34" stroke="#fffdf6" stroke-width="7" stroke-linecap="round" style="filter:drop-shadow(1px 2px 1px #0003)"/><path d="M243 135l4 2l-1 4l-4 -1z" fill="url(#g)"/><path d="M242 155l6 4l-2 6l-6 -2z" fill="url(#g)"/><path d="M253 143l3 2l-1 3l-3 -1z" fill="url(#g)"/><path d="M253 130l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M221 166l6 4l-2 6l-6 -2z" fill="url(#g)"/><path d="M251 154l7 4l-3 7l-7 -2z" fill="url(#g)"/><path d="M224 161l4 3l-2 4l-4 -1z" fill="url(#g)"/><path d="M252 165l5 3l-2 5l-5 -1z" fill="url(#g)"/><path d="M237 134l3 2l-1 3l-3 -1z" fill="url(#g)"/><path d="M240 151l6 4l-3 6l-6 -2z" fill="url(#g)"/><path d="M241 138l4 3l-2 4l-4 -1z" fill="url(#g)"/><g fill="#e8b4c8"><rect x="157" y="62" width="7" height="48" rx="2"/><rect x="178" y="62" width="7" height="48" rx="2"/><rect x="199" y="62" width="7" height="48" rx="2"/></g><g fill="#ffd23f" class="fire"><ellipse cx="160.5" cy="50" rx="6" ry="11"/><ellipse cx="181.5" cy="50" rx="6" ry="11"/><ellipse cx="202.5" cy="50" rx="6" ry="11"/></g><path d="M228 118L240 111" stroke="#6f8f4e"/><circle cx="240" cy="111" r="2.8" fill="#fff"/><path d="M228 118L206 122" stroke="#6f8f4e"/><circle cx="206" cy="122" r="2.8" fill="#fff"/><path d="M228 118L242 95" stroke="#6f8f4e"/><circle cx="242" cy="95" r="2.8" fill="#fff"/><path d="M228 118L230 106" stroke="#6f8f4e"/><circle cx="230" cy="106" r="2.8" fill="#fff"/><path d="M228 118L241 103" stroke="#6f8f4e"/><circle cx="241" cy="103" r="2.8" fill="#fff"/><path d="M228 118L216 110" stroke="#6f8f4e"/><circle cx="216" cy="110" r="2.8" fill="#fff"/><path d="M228 118L249 95" stroke="#6f8f4e"/><circle cx="249" cy="95" r="2.8" fill="#fff"/><path d="M228 118L211 114" stroke="#6f8f4e"/><circle cx="211" cy="114" r="2.8" fill="#fff"/><path d="M228 118L245 110" stroke="#6f8f4e"/><circle cx="245" cy="110" r="2.8" fill="#fff"/><path d="M228 118L225 123" stroke="#6f8f4e"/><circle cx="225" cy="123" r="2.8" fill="#fff"/><path d="M228 118L240 94" stroke="#6f8f4e"/><circle cx="240" cy="94" r="2.8" fill="#fff"/><path d="M228 118L245 99" stroke="#6f8f4e"/><circle cx="245" cy="99" r="2.8" fill="#fff"/><path d="M228 118L219 122" stroke="#6f8f4e"/><circle cx="219" cy="122" r="2.8" fill="#fff"/><path d="M228 118L225 121" stroke="#6f8f4e"/><circle cx="225" cy="121" r="2.8" fill="#fff"/><path d="M228 118L213 123" stroke="#6f8f4e"/><circle cx="213" cy="123" r="2.8" fill="#fff"/><path d="M228 118L214 97" stroke="#6f8f4e"/><circle cx="214" cy="97" r="2.8" fill="#fff"/><path d="M228 118L228 104" stroke="#6f8f4e"/><circle cx="228" cy="104" r="2.8" fill="#fff"/><path d="M228 118L230 125" stroke="#6f8f4e"/><circle cx="230" cy="125" r="2.8" fill="#fff"/><path d="M228 118L237 92" stroke="#6f8f4e"/><circle cx="237" cy="92" r="2.8" fill="#fff"/><path d="M228 118L220 112" stroke="#6f8f4e"/><circle cx="220" cy="112" r="2.8" fill="#fff"/><path d="M228 118L227 118" stroke="#6f8f4e"/><circle cx="227" cy="118" r="2.8" fill="#fff"/><path d="M228 118L227 95" stroke="#6f8f4e"/><circle cx="227" cy="95" r="2.8" fill="#fff"/><g transform="translate(245 96)"><circle r="23" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="17" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="69 17"/><circle cx="1" cy="-1" r="12" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="48 12"/><circle cx="2" cy="-2" r="7" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="28 7"/></g><path d="M150 188L139 193" stroke="#6f8f4e"/><circle cx="139" cy="193" r="2.8" fill="#fff"/><path d="M150 188L144 190" stroke="#6f8f4e"/><circle cx="144" cy="190" r="2.8" fill="#fff"/><path d="M150 188L171 185" stroke="#6f8f4e"/><circle cx="171" cy="185" r="2.8" fill="#fff"/><path d="M150 188L158 184" stroke="#6f8f4e"/><circle cx="158" cy="184" r="2.8" fill="#fff"/><path d="M150 188L142 195" stroke="#6f8f4e"/><circle cx="142" cy="195" r="2.8" fill="#fff"/><path d="M150 188L149 195" stroke="#6f8f4e"/><circle cx="149" cy="195" r="2.8" fill="#fff"/><path d="M150 188L141 193" stroke="#6f8f4e"/><circle cx="141" cy="193" r="2.8" fill="#fff"/><path d="M150 188L163 184" stroke="#6f8f4e"/><circle cx="163" cy="184" r="2.8" fill="#fff"/><path d="M150 188L147 167" stroke="#6f8f4e"/><circle cx="147" cy="167" r="2.8" fill="#fff"/><path d="M150 188L162 175" stroke="#6f8f4e"/><circle cx="162" cy="175" r="2.8" fill="#fff"/><path d="M150 188L157 167" stroke="#6f8f4e"/><circle cx="157" cy="167" r="2.8" fill="#fff"/><path d="M150 188L132 167" stroke="#6f8f4e"/><circle cx="132" cy="167" r="2.8" fill="#fff"/><path d="M150 188L164 168" stroke="#6f8f4e"/><circle cx="164" cy="168" r="2.8" fill="#fff"/><path d="M150 188L168 175" stroke="#6f8f4e"/><circle cx="168" cy="175" r="2.8" fill="#fff"/><path d="M150 188L153 175" stroke="#6f8f4e"/><circle cx="153" cy="175" r="2.8" fill="#fff"/><path d="M150 188L155 165" stroke="#6f8f4e"/><circle cx="155" cy="165" r="2.8" fill="#fff"/><path d="M150 188L146 196" stroke="#6f8f4e"/><circle cx="146" cy="196" r="2.8" fill="#fff"/><path d="M150 188L136 186" stroke="#6f8f4e"/><circle cx="136" cy="186" r="2.8" fill="#fff"/><path d="M150 188L142 173" stroke="#6f8f4e"/><circle cx="142" cy="173" r="2.8" fill="#fff"/><path d="M150 188L129 163" stroke="#6f8f4e"/><circle cx="129" cy="163" r="2.8" fill="#fff"/><path d="M150 188L170 192" stroke="#6f8f4e"/><circle cx="170" cy="192" r="2.8" fill="#fff"/><path d="M150 188L163 191" stroke="#6f8f4e"/><circle cx="163" cy="191" r="2.8" fill="#fff"/><g transform="translate(137 178)"><circle r="24" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="18" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="72 18"/><circle cx="1" cy="-1" r="12" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="50 12"/><circle cx="2" cy="-2" r="7" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="29 7"/></g><g transform="translate(160 190)"><circle r="15" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="11" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="45 11"/><circle cx="1" cy="-1" r="8" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="31 8"/><circle cx="2" cy="-2" r="4" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="18 4"/></g><path d="M298 248L318 228" stroke="#6f8f4e"/><circle cx="318" cy="228" r="2.8" fill="#fff"/><path d="M298 248L302 240" stroke="#6f8f4e"/><circle cx="302" cy="240" r="2.8" fill="#fff"/><path d="M298 248L301 256" stroke="#6f8f4e"/><circle cx="301" cy="256" r="2.8" fill="#fff"/><path d="M298 248L309 257" stroke="#6f8f4e"/><circle cx="309" cy="257" r="2.8" fill="#fff"/><path d="M298 248L281 245" stroke="#6f8f4e"/><circle cx="281" cy="245" r="2.8" fill="#fff"/><path d="M298 248L306 249" stroke="#6f8f4e"/><circle cx="306" cy="249" r="2.8" fill="#fff"/><path d="M298 248L303 252" stroke="#6f8f4e"/><circle cx="303" cy="252" r="2.8" fill="#fff"/><path d="M298 248L289 255" stroke="#6f8f4e"/><circle cx="289" cy="255" r="2.8" fill="#fff"/><path d="M298 248L294 244" stroke="#6f8f4e"/><circle cx="294" cy="244" r="2.8" fill="#fff"/><path d="M298 248L315 247" stroke="#6f8f4e"/><circle cx="315" cy="247" r="2.8" fill="#fff"/><path d="M298 248L290 230" stroke="#6f8f4e"/><circle cx="290" cy="230" r="2.8" fill="#fff"/><path d="M298 248L290 245" stroke="#6f8f4e"/><circle cx="290" cy="245" r="2.8" fill="#fff"/><path d="M298 248L320 254" stroke="#6f8f4e"/><circle cx="320" cy="254" r="2.8" fill="#fff"/><path d="M298 248L294 236" stroke="#6f8f4e"/><circle cx="294" cy="236" r="2.8" fill="#fff"/><path d="M298 248L312 232" stroke="#6f8f4e"/><circle cx="312" cy="232" r="2.8" fill="#fff"/><path d="M298 248L294 222" stroke="#6f8f4e"/><circle cx="294" cy="222" r="2.8" fill="#fff"/><path d="M298 248L284 241" stroke="#6f8f4e"/><circle cx="284" cy="241" r="2.8" fill="#fff"/><path d="M298 248L307 244" stroke="#6f8f4e"/><circle cx="307" cy="244" r="2.8" fill="#fff"/><path d="M298 248L292 256" stroke="#6f8f4e"/><circle cx="292" cy="256" r="2.8" fill="#fff"/><path d="M298 248L303 228" stroke="#6f8f4e"/><circle cx="303" cy="228" r="2.8" fill="#fff"/><path d="M298 248L279 257" stroke="#6f8f4e"/><circle cx="279" cy="257" r="2.8" fill="#fff"/><path d="M298 248L319 255" stroke="#6f8f4e"/><circle cx="319" cy="255" r="2.8" fill="#fff"/><g transform="translate(300 247)"><circle r="17" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="13" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="51 13"/><circle cx="1" cy="-1" r="9" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="35 9"/><circle cx="2" cy="-2" r="5" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="20 5"/></g><path d="M175 383L180 368" stroke="#6f8f4e"/><circle cx="180" cy="368" r="2.8" fill="#fff"/><path d="M175 383L157 366" stroke="#6f8f4e"/><circle cx="157" cy="366" r="2.8" fill="#fff"/><path d="M175 383L163 390" stroke="#6f8f4e"/><circle cx="163" cy="390" r="2.8" fill="#fff"/><path d="M175 383L192 385" stroke="#6f8f4e"/><circle cx="192" cy="385" r="2.8" fill="#fff"/><path d="M175 383L160 366" stroke="#6f8f4e"/><circle cx="160" cy="366" r="2.8" fill="#fff"/><path d="M175 383L166 391" stroke="#6f8f4e"/><circle cx="166" cy="391" r="2.8" fill="#fff"/><path d="M175 383L160 385" stroke="#6f8f4e"/><circle cx="160" cy="385" r="2.8" fill="#fff"/><path d="M175 383L183 377" stroke="#6f8f4e"/><circle cx="183" cy="377" r="2.8" fill="#fff"/><path d="M175 383L195 366" stroke="#6f8f4e"/><circle cx="195" cy="366" r="2.8" fill="#fff"/><path d="M175 383L176 363" stroke="#6f8f4e"/><circle cx="176" cy="363" r="2.8" fill="#fff"/><path d="M175 383L157 358" stroke="#6f8f4e"/><circle cx="157" cy="358" r="2.8" fill="#fff"/><path d="M175 383L167 361" stroke="#6f8f4e"/><circle cx="167" cy="361" r="2.8" fill="#fff"/><path d="M175 383L156 393" stroke="#6f8f4e"/><circle cx="156" cy="393" r="2.8" fill="#fff"/><path d="M175 383L166 389" stroke="#6f8f4e"/><circle cx="166" cy="389" r="2.8" fill="#fff"/><path d="M175 383L184 383" stroke="#6f8f4e"/><circle cx="184" cy="383" r="2.8" fill="#fff"/><path d="M175 383L182 391" stroke="#6f8f4e"/><circle cx="182" cy="391" r="2.8" fill="#fff"/><path d="M175 383L192 383" stroke="#6f8f4e"/><circle cx="192" cy="383" r="2.8" fill="#fff"/><path d="M175 383L178 382" stroke="#6f8f4e"/><circle cx="178" cy="382" r="2.8" fill="#fff"/><path d="M175 383L185 377" stroke="#6f8f4e"/><circle cx="185" cy="377" r="2.8" fill="#fff"/><path d="M175 383L175 363" stroke="#6f8f4e"/><circle cx="175" cy="363" r="2.8" fill="#fff"/><path d="M175 383L190 374" stroke="#6f8f4e"/><circle cx="190" cy="374" r="2.8" fill="#fff"/><path d="M175 383L156 363" stroke="#6f8f4e"/><circle cx="156" cy="363" r="2.8" fill="#fff"/><g transform="translate(92 377)"><circle r="22" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="16" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="66 16"/><circle cx="1" cy="-1" r="11" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="46 11"/><circle cx="2" cy="-2" r="7" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="26 7"/></g><g transform="translate(128 369)"><circle r="23" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="17" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="69 17"/><circle cx="1" cy="-1" r="12" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="48 12"/><circle cx="2" cy="-2" r="7" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="28 7"/></g><g transform="translate(150 389)"><circle r="21" fill="#f4ead8" stroke="#d8c7a8"/><circle cx="0" cy="0" r="16" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="63 16"/><circle cx="1" cy="-1" r="11" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="44 11"/><circle cx="2" cy="-2" r="6" fill="#fffaf0" stroke="#d8c7a8" stroke-width="1.5" stroke-dasharray="25 6"/></g><text x="200" y="338" text-anchor="middle" font-family="Georgia,serif" font-size="38" font-weight="bold" letter-spacing="4" fill="url(#g)" stroke="#6b4a0c" stroke-width=".8">SHUMAIL</text><g transform="translate(380 55)"><g class="hb" style="animation-delay:0s"><path d="M0 30q-12 25 0 45t-4 40" fill="none" stroke="#fff" stroke-width="2"/><path d="M0 30C-55-5-30-45 0-20C30-45 55-5 0 30Z" fill="#ff4fa3"/><ellipse cx="-17" cy="-17" rx="6" ry="9" fill="#fff" opacity=".5"/></g></g><g transform="translate(415 125)"><g class="hb" style="animation-delay:-1s"><path d="M0 30q-12 25 0 45t-4 40" fill="none" stroke="#fff" stroke-width="2"/><path d="M0 30C-55-5-30-45 0-20C30-45 55-5 0 30Z" fill="#ff4fa3"/><ellipse cx="-17" cy="-17" rx="6" ry="9" fill="#fff" opacity=".5"/></g></g>
+  </svg>
+  <p id="wish" aria-live="polite">Cake par tap karke candles bujhao</p>
+  <button onclick="var p=document.getElementById('poem');p.hidden=!p.hidden;if(!p.hidden)p.scrollIntoView({behavior:'smooth'})">💌 Yahan click karo</button>
+  <p id="poem" hidden lang="ur" dir="rtl">تیرا جنم دن میرے دل کا تہوار ہے<br>تو میری زندگی کا سب سے پیارا پیار ہے</p>
+  <div id="sky" aria-hidden="true"></div>
+  <script>
+    var icons=['🎈','💖','✨','🎉','🎊','⭐'];
+    for(var i=0;i<28;i++){
+      var e=document.createElement('span');
+      e.textContent=icons[i%icons.length];
+      e.style.left=Math.random()*95+'%';
+      e.style.fontSize=(18+Math.random()*26)+'px';
+      e.style.animationDuration=(6+Math.random()*8)+'s';
+      e.style.animationDelay=-Math.random()*14+'s';
+      document.getElementById('sky').appendChild(e);
+    }
+  </script>
+  <script>
+    var out=false;
+    document.querySelector('svg').addEventListener('click',function(){
+      var fire=document.querySelector('.fire'),wish=document.getElementById('wish');
+      out=!out;
+      fire.classList.toggle('off',out);
+      wish.textContent=out?'Wish maang li? 🤭':'Cake par tap karke candles bujhao';
+      if(!out)return;
+      var colors=['#ffe066','#ff4fa3','#7fe7ff','#8bff9a','#fff'];
+      for(var i=0;i<120;i++){
+        var c=document.createElement('i');
+        c.className='conf';
+        c.style.background=colors[i%5];
+        document.body.appendChild(c);
+        var x=(Math.random()-.5)*innerWidth,y=(Math.random()-.7)*innerHeight;
+        c.animate([{transform:'none',opacity:1},{transform:'translate('+x+'px,'+y+'px) rotate(500deg)',opacity:1,offset:.6},{transform:'translate('+x+'px,'+(y+250)+'px) rotate(800deg)',opacity:0}],{duration:1800+Math.random()*900,easing:'ease-out'}).onfinish=(function(el){return function(){el.remove()}})(c);
+      }
+    });
+  </script>
+  <button id="music">🎵 Music chalao</button>
+  <script>
+    (function(){
+      var ctx,nodes=[],timer,btn=document.getElementById('music');
+      var tune=[[392,.75],[392,.25],[440,1],[392,1],[523,1],[494,2],[392,.75],[392,.25],[440,1],[392,1],[587,1],[523,2],[392,.75],[392,.25],[784,1],[659,1],[523,1],[494,1],[440,2],[698,.75],[698,.25],[659,1],[523,1],[587,1],[523,2]];
+      function stop(){clearTimeout(timer);nodes.forEach(function(o){o.stop()});nodes=[];timer=null;btn.textContent='🎵 Music chalao'}
+      function play(){
+        stop();
+        ctx=ctx||new (window.AudioContext||window.webkitAudioContext)();
+        ctx.resume();
+        var t=ctx.currentTime+.6;
+        tune.forEach(function(n){
+          var o=ctx.createOscillator(),g=ctx.createGain(),d=n[1]*.45;
+          o.type='triangle';o.frequency.value=n[0];
+          g.gain.setValueAtTime(0,t);
+          g.gain.linearRampToValueAtTime(.25,t+.03);
+          g.gain.linearRampToValueAtTime(0,t+d);
+          o.connect(g);g.connect(ctx.destination);
+          o.start(t);o.stop(t+d);nodes.push(o);t+=d;
+        });
+        timer=setTimeout(stop,(t-ctx.currentTime)*1000);
+        btn.textContent='🔇 Music band karo';
+      }
+      btn.addEventListener('click',function(){timer?stop():play()});
+      document.getElementById('env').addEventListener('click',play,{once:true});
+    })();
+  </script>
+  <div id="quiz">
+    <p>Kya aap ab bhi bewafa hain? 🤨</p>
+    <button id="yes">Haan 😌</button><button id="no">Nahi 🙄</button>
+    <p id="ans" aria-live="polite"></p>
+  </div>
+  <script>
+    (function(){
+      var no=document.getElementById('no'),ans=document.getElementById('ans'),tries=0;
+      var lines=['Arre kahan? 😜','Itni aasani se nahi!','Jhoot bolna mana hai 🤭','Pakar ke dikhao!','Haan wala button bilkul free hai 😂'];
+      function run(e){
+        e.preventDefault();
+        if(!no.classList.contains('run')){document.body.appendChild(no);no.classList.add('run')}
+        no.style.left=Math.random()*(innerWidth-no.offsetWidth-20)+10+'px';
+        no.style.top=Math.random()*(innerHeight-no.offsetHeight-20)+10+'px';
+        ans.textContent=lines[tries++%lines.length];
+      }
+      ['pointerenter','pointerdown','click','focus'].forEach(function(n){no.addEventListener(n,run)});
+      document.getElementById('yes').addEventListener('click',function(){
+        no.style.display='none';
+        ans.textContent='Pata tha! 😂 Sachai qubool karne par aik extra cake ka tukra aapka. 🎂';
+      });
+    })();
+  </script>
+</body>
+</html>
